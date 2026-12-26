@@ -19,9 +19,9 @@
 
 ### `> whoami`
 
-I'm an IT security engineer and the whole security team where I work: alerts come in at L1 and stay with me through L3. That means triage, investigation, response, and the write-up afterwards. I've been in cybersecurity and IT for about three years and hold an MSc in Cybersecurity.
+I'm an IT Security Engineer running a one-person security team. Alerts come in at L1 and stay with me through L3. I handle everything from triage and investigation to incident response and the final write-up. I've spent about three years in IT and cybersecurity and hold an MSc in Cybersecurity.
 
-I'm also a developer. When the queue is quiet I build web apps and automation tools, mostly in TypeScript and Python.
+I also build things. When the alert queue is quiet, you'll find me developing web apps and automation tools with TypeScript and Python.
 
 ### `> ls ./what-i-do`
 
